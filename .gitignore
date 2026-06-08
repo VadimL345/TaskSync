@@ -1,0 +1,46 @@
+﻿# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Build output
+client/dist/
+server/dist/
+
+# Coverage reports
+client/coverage/
+server/coverage/
+
+# Vite cache
+client/.vite/
+
+# Environment variables
+.env
+client/.env
+server/.env
+*.env.local
+*.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Diploma docs — local only
+doc/
+PROJECT_CONTEXT.md
+CLAUDE.md
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
